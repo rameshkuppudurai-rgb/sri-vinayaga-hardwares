@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Vinayaga Hardwares &amp; Electricals | Hardware, Paint, Pipe, Plumbing &amp; Wire Shop in Kinathukadavu</title>
+  <meta name="description" content="Sri Vinayaga Hardwares &amp; Electricals in Kinathukadavu, Coimbatore (Pollachi Main Road). Wholesale &amp; retail hardware, electrical wires, switches, PVC/CPVC pipes, plumbing fittings, water tanks, Asian Paints &amp; Birla Opus paints. Same-day delivery. Call 097915 77770.">
+  <meta name="keywords" content="hardware shop in kinathukadavu, paint shop in kinathukadavu, pipe shop in kinathukadavu, plumbing shop in kinathukadavu, wire shop in kinathukadavu, electrical shop in kinathukadavu, asian paints kinathukadavu, birla opus kinathukadavu, supreme pipes kinathukadavu, finolex wires kinathukadavu">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="Sri Vinayaga Hardwares &amp; Electricals — Kinathukadavu, Coimbatore">
+  <meta property="og:description" content="Hardware, Electricals, Wires, Pipes, Plumbing &amp; Paints at wholesale prices in Kinathukadavu. Call/WhatsApp 097915 77770.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #0b6e3b;
+      --primary-dark: #074f2a;
+      --accent: #f59e0b;
+      --bg: #f8faf9;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: inherit; }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--primary-dark);
+      color: #e5e7eb;
+      font-size: 0.85rem;
+      padding: 8px 16px;
+      text-align: center;
+    }
+    .topbar strong { color: #fde68a; }
+
+    /* Header */
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--primary-dark);
+      letter-spacing: -0.02em;
+    }
+    .brand span { display: block; font-size: 0.78rem; font-weight: 600; color: var(--muted); }
+    .nav-links { display: flex; gap: 18px; font-size: 0.92rem; font-weight: 600; color: var(--muted); flex-wrap: wrap; }
+    .nav-links a:hover { color: var(--primary); }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      transition: transform 0.15s ease, background 0.15s ease;
+      cursor: pointer;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-dark); }
+    .btn-accent { background: var(--accent); color: #111827; }
+    .btn-outline { background: #fff; color: var(--primary-dark); border: 1.5px solid var(--primary); }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #064e2b 0%, #0b6e3b 60%, #0f8a4b 100%);
+      color: #fff;
+      padding: 56px 20px;
+    }
+    .hero-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.25fr 0.9fr;
+      gap: 32px;
+      align-items: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+    .hero h1 {
+      font-size: clamp(1.85rem, 3.6vw, 2.7rem);
+      line-height: 1.18;
+      font-weight: 800;
+      margin-bottom: 14px;
+    }
+    .hero p {
+      font-size: 1.05rem;
+      color: #e5f5ec;
+      margin-bottom: 24px;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+    .hero-card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 16px;
+      padding: 22px;
+    }
+    .hero-card h2 { font-size: 1.1rem; margin-bottom: 12px; color: #fde68a; }
+    .hero-card ul { list-style: none; display: grid; gap: 9px; font-size: 0.95rem; }
+    .hero-card li::before { content: "✔ "; color: #fde68a; font-weight: 700; }
+
+    /* Sections */
+    .section { max-width: 1120px; margin: 0 auto; padding: 54px 20px; }
+    .section-head { margin-bottom: 28px; }
+    .section-head h2 { font-size: 1.75rem; font-weight: 800; color: var(--primary-dark); margin-bottom: 6px; }
+    .section-head p { color: var(--muted); font-size: 1rem; }
+
+    /* 4 Departments Grid */
+    .dept-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .dept-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    }
+    .dept-tag {
+      display: inline-block;
+      background: #ecfdf5;
+      color: var(--primary-dark);
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .dept-card h3 { font-size: 1.15rem; font-weight: 700; margin-bottom: 8px; }
+    .dept-card p { font-size: 0.92rem; color: var(--muted); margin-bottom: 12px; }
+    .dept-card ul { padding-left: 18px; font-size: 0.9rem; color: #374151; display: grid; gap: 4px; }
+
+    /* Products Grid */
+    .prod-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .prod-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .prod-card img {
+      width: 100%;
+      height: 210px;
+      object-fit: contain;
+      background: #fff;
+      padding: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .prod-body { padding: 16px; flex: 1; display: flex; flex-direction: column; gap: 6px; }
+    .prod-cat { font-size: 0.75rem; font-weight: 700; color: var(--primary); text-transform: uppercase; }
+    .prod-body h3 { font-size: 1rem; font-weight: 700; }
+    .prod-body p { font-size: 0.88rem; color: var(--muted); }
+
+    /* Brands Strip */
+    .brands-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-pill {
+      background: #f3f4f6;
+      border: 1px solid var(--border);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #1f2937;
+    }
+
+    /* FAQ */
+    .faq-grid { display: grid; gap: 14px; }
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 20px;
+    }
+    .faq-item h3 { font-size: 1rem; font-weight: 700; color: var(--primary-dark); margin-bottom: 6px; }
+    .faq-item p { font-size: 0.93rem; color: var(--muted); }
+
+    /* Contact Box */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    .contact-list { display: grid; gap: 12px; font-size: 0.95rem; }
+    .contact-list div strong { display: block; color: var(--primary-dark); font-size: 0.85rem; text-transform: uppercase; }
+
+    footer {
+      background: #111827;
+      color: #9ca3af;
+      text-align: center;
+      padding: 26px 20px;
+      font-size: 0.88rem;
+    }
+    footer strong { color: #fff; }
+
+    @media (max-width: 820px) {
+      .hero-inner, .contact-grid { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+  </style>
+
+  <!-- Structured Data for Google Local SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HardwareStore",
+    "name": "Sri Vinayaga Hardwares & Electricals",
+    "description": "Wholesale and retail hardware, electrical, wire, pipe, plumbing, and paint store in Kinathukadavu, Coimbatore.",
+    "foundingDate": "2010-02-24",
+    "telephone": "+91-9791577770",
+    "priceRange": "₹",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7/10, Near Bharat Petroleum Bunk, Pollachi Main Road",
+      "addressLocality": "Kinathukadavu",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "642109",
+      "addressCountry": "IN"
+    },
+    "areaServed": [
+      "Kinathukadavu",
+      "Pollachi",
+      "Negamam",
+      "Malumichampatti",
+      "Othakalmandapam",
+      "Coimbatore"
+    ],
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <div class="topbar">
+    Serving Kinathukadavu, Negamam, Malumichampatti &amp; Pollachi since 2010 &bull; <strong>Same-Day Local Delivery Available</strong>
+  </div>
+
+  <header>
+    <div class="nav">
+      <div class="brand">
+        Sri Vinayaga Hardwares &amp; Electricals
+        <span>Pollachi Main Road, Kinathukadavu</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#departments">Departments</a>
+        <a href="#products">Products</a>
+        <a href="#brands">Brands</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary" href="tel:+919791577770">Call 097915 77770</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="badge">Wholesale &amp; Retail &bull; Est. 2010 &bull; 4.9&#9733; Rated</div>
+        <h1>Hardware, Paint, Pipe, Plumbing &amp; Electrical Shop in Kinathukadavu</h1>
+        <p>
+          Your one-stop wholesale store on Pollachi Main Road for <strong>Asian Paints, Birla Opus, Finolex &amp; Fybros wires, Supreme &amp; Vasavi pipes, Watertec taps, water tanks, and construction hardware</strong>.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-accent" href="https://wa.me/919791577770?text=Hi%20Sri%20Vinayaga%20Hardwares%2C%20I%20need%20a%20price%20quote." target="_blank" rel="noopener">WhatsApp for Quote</a>
+          <a class="btn btn-outline" href="https://maps.google.com/?q=Sri+Vinayaga+hardwares+and+electricals+Kinathukadavu" target="_blank" rel="noopener">Get Directions</a>
+          <a class="btn btn-outline" href="https://g.page/r/CSWTAKOpb5sAEBM/review" target="_blank" rel="noopener">Rate Us on Google</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h2>Why Builders &amp; Homeowners Choose Us</h2>
+        <ul>
+          <li>Wholesale pricing on single &amp; bulk orders</li>
+          <li>100% genuine branded materials</li>
+          <li>All 4 departments under one roof</li>
+          <li>Same-day delivery around Kinathukadavu</li>
+          <li>Special contractor &amp; electrician rates</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="departments">
+    <div class="section-head">
+      <h2>All 4 Departments Under One Roof in Kinathukadavu</h2>
+      <p>Complete building, renovation, and agricultural supplies for homes, farms, and contractors.</p>
+    </div>
+    <div class="dept-grid">
+      <article class="dept-card">
+        <span class="dept-tag">HARDWARE &amp; TOOLS</span>
+        <h3>Hardware Shop in Kinathukadavu</h3>
+        <p>Complete construction, door, and farm hardware at wholesale rates.</p>
+        <ul>
+          <li>Door locks, hinges &amp; tower bolts</li>
+          <li>Nuts, bolts, screws &amp; fasteners</li>
+          <li>Hand tools &amp; power tools</li>
+          <li>Agricultural &amp; fencing hardware</li>
+        </ul>
+      </article>
+
+      <article class="dept-card">
+        <span class="dept-tag">ELECTRICALS &amp; WIRES</span>
+        <h3>Electrical &amp; Wire Shop in Kinathukadavu</h3>
+        <p>Safe, ISI-certified house wiring cables, switchgear, and lighting.</p>
+        <ul>
+          <li>Finolex &amp; Fybros FR/FRLS wires</li>
+          <li>Modular switches &amp; sockets</li>
+          <li>MCBs, distribution boards &amp; starters</li>
+          <li>LED bulbs, battens, floodlights &amp; fans</li>
+        </ul>
+      </article>
+
+      <article class="dept-card">
+        <span class="dept-tag">PIPES &amp; PLUMBING</span>
+        <h3>Pipe &amp; Plumbing Shop in Kinathukadavu</h3>
+        <p>Durable plumbing and agricultural piping, tanks, and bathroom fittings.</p>
+        <ul>
+          <li>Supreme, Finolex &amp; Vasavi PVC/CPVC/UPVC pipes</li>
+          <li>Vasavi multi-layer overhead water tanks</li>
+          <li>Watertec taps, valves &amp; bathroom fittings</li>
+          <li>Solvent cement, borewell &amp; pump fittings</li>
+        </ul>
+      </article>
+
+      <article class="dept-card">
+        <span class="dept-tag">PAINTS &amp; WATERPROOFING</span>
+        <h3>Paint Shop in Kinathukadavu</h3>
+        <p>Interior emulsions, exterior weatherproof paints, and terrace waterproofing.</p>
+        <ul>
+          <li>Asian Paints Royale, Apcolite &amp; Damp Proof</li>
+          <li>Birla Opus paints &amp; Alldry waterproofing</li>
+          <li>Wall putty, primers, enamels &amp; thinners</li>
+          <li>Brushes, rollers &amp; painting tools</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="products" style="padding-top: 10px;">
+    <div class="section-head">
+      <h2>Popular Stocked Products</h2>
+      <p>Call or WhatsApp <a href="tel:+919791577770" style="color: var(--primary); font-weight: 700;">097915 77770</a> for today’s wholesale price.</p>
+    </div>
+    <div class="prod-grid">
+      <div class="prod-card">
+        <img src="images/01_asian_paints_damp_proof.png" alt="Asian Paints SmartCare Damp Proof in Kinathukadavu">
+        <div class="prod-body">
+          <span class="prod-cat">Paints &amp; Waterproofing</span>
+          <h3>Asian Paints SmartCare Damp Proof</h3>
+          <p>8 years warranty waterproofing coating for terraces and exterior walls.</p>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <img src="images/02_asian_paints_apcolite_premium.png" alt="Asian Paints Apcolite Premium Emulsion in Kinathukadavu">
+        <div class="prod-body">
+          <span class="prod-cat">Paints</span>
+          <h3>Asian Paints Apcolite Premium Emulsion</h3>
+          <p>Smooth, washable, long-lasting interior wall finish.</p>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <img src="images/03_asian_paints_royale_luxury.png" alt="Asian Paints Royale Luxury Emulsion in Kinathukadavu">
+        <div class="prod-body">
+          <span class="prod-cat">Paints</span>
+          <h3>Asian Paints Royale Luxury Emulsion</h3>
+          <p>Teflon-protected luxury finish with stain resistance.</p>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <img src="images/04_supreme_3_4_cpvc_pipe.png" alt="Supreme CPVC Pipe and Fittings in Kinathukadavu">
+        <div class="prod-body">
+          <span class="prod-cat">Pipes &amp; Plumbing</span>
+          <h3>Supreme 3/4" CPVC Pipe &amp; Fittings</h3>
+          <p>Hot &amp; cold water plumbing pipes and fittings (3m length).</p>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <img src="images/05_supreme_1_upvc_pipe.png" alt="Supreme UPVC Pipe and Fittings in Kinathukadavu">
+        <div class="prod-body">
+          <span class="prod-cat">Pipes &amp; Plumbing</span>
+          <h3>Supreme 1" UPVC Pipe &amp; Fittings</h3>
+          <p>High-pressure residential and agricultural water supply pipes (6m length).</p>
+        </div>
+      </div>
+
+      <div class="prod-card">
+        <img src="images/06_birla_opus_alldry.png" alt="Birla Opus Alldry Wall N Roof in Kinathukadavu">
+        <div class="prod-body">
+          <span class="prod-cat">Paints &amp; Waterproofing</span>
+          <h3>Birla Opus Alldry Wall N Roof</h3>
+          <p>Heavy-duty waterproofing solution for roofs, terraces, and exterior walls.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="brands" style="padding-top: 10px;">
+    <div class="section-head">
+      <h2>Authorized &amp; Stocked Brands</h2>
+      <p>Genuine products sourced for builders, electricians, plumbers, and homeowners.</p>
+    </div>
+    <div class="brands-box">
+      <span class="brand-pill">Asian Paints</span>
+      <span class="brand-pill">Birla Opus</span>
+      <span class="brand-pill">Finolex Cables</span>
+      <span class="brand-pill">Fybros</span>
+      <span class="brand-pill">Supreme Pipes</span>
+      <span class="brand-pill">Finolex Pipes</span>
+      <span class="brand-pill">Vasavi Pipes &amp; Tanks</span>
+      <span class="brand-pill">Watertec</span>
+    </div>
+  </section>
+
+  <section class="section" id="faq" style="padding-top: 10px;">
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-grid">
+      <div class="faq-item">
+        <h3>Where is Sri Vinayaga Hardwares &amp; Electricals located in Kinathukadavu?</h3>
+        <p>We are located at 7/10, Near Bharat Petroleum Bunk, Pollachi Main Road, Kinathukadavu, Coimbatore, Tamil Nadu 642109.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do you sell paints, plumbing pipes, and electrical wires at wholesale prices?</h3>
+        <p>Yes. Whether you are building a home or buying for a farm or construction site, we offer wholesale rates on Asian Paints, Birla Opus, Finolex &amp; Fybros wires, Supreme &amp; Vasavi pipes, Watertec taps, and hardware.</p>
+      </div>
+      <div class="faq-item">
+        <h3>Do you offer same-day delivery near Kinathukadavu?</h3>
+        <p>Yes, we provide same-day local delivery across Kinathukadavu, Negamam, Malumichampatti, Othakalmandapam, and Pollachi.</p>
+      </div>
+      <div class="faq-item">
+        <h3>What are your shop opening hours?</h3>
+        <p>Monday to Saturday: 8:00 AM – 8:00 PM. Sunday: 9:00 AM – 1:00 PM.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" style="padding-top: 10px;">
+    <div class="contact-grid">
+      <div class="contact-list">
+        <h2 style="color: var(--primary-dark);">Visit or Contact Our Store</h2>
+        <div>
+          <strong>Address</strong>
+          7/10, Near Bharat Petroleum Bunk, Pollachi Main Road, Kinathukadavu, Tamil Nadu 642109
+        </div>
+        <div>
+          <strong>Phone &amp; WhatsApp</strong>
+          <a href="tel:+919791577770">097915 77770</a>
+        </div>
+        <div>
+          <strong>Opening Hours</strong>
+          Mon – Sat: 8:00 AM – 8:00 PM &bull; Sun: 9:00 AM – 1:00 PM
+        </div>
+        <div>
+          <strong>Service Areas</strong>
+          Kinathukadavu, Pollachi, Negamam, Malumichampatti, Othakalmandapam &amp; Coimbatore
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column; justify-content: center; gap: 12px;">
+        <a class="btn btn-primary" href="tel:+919791577770">Call 097915 77770 Now</a>
+        <a class="btn btn-accent" href="https://wa.me/919791577770?text=Hi%20Sri%20Vinayaga%20Hardwares%2C%20please%20share%20rates." target="_blank" rel="noopener">Send Material List on WhatsApp</a>
+        <a class="btn btn-outline" href="https://g.page/r/CSWTAKOpb5sAEBM/review" target="_blank" rel="noopener">Leave a 5&#9733; Google Review</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <strong>Sri Vinayaga Hardwares &amp; Electricals</strong> &bull; Pollachi Main Road, Kinathukadavu, Coimbatore – 642109 &bull; Est. 2010
+  </footer>
+
+</body>
+</html>
